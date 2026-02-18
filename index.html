@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Consony</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Login -->
+     <div id="login">
+        <h2>Iniciar Sesión</h2>
+        <input type="text" id="usuario" placeholder="Usuario">
+        <input type="password" id="password" placeholder="Contraseña">
+        <button onclick="iniciarSesion()">Ingresar</button>
+        <p id="mensajeLogin"></p>
+     </div>
+
+        <!--Tienda virtual-->
+
+    <div id="tienda" style="display: none;">
+    <div class="logo">
+    <h1><span>C</span>onsony</h1>
+    </div>
+
+    <div class="barra-superior">
+        <button onclick="toggleDarkMode()">Modo Oscuro</button>
+        <button onclick="toggleCarrito()">Carrito (<span id="contador">0</span>)</button>
+    </div>
+
+    <div id="carrito" class="carrito">
+        <h2>Tu Carrito</h2>
+        <ul id="listaCarrito"></ul>
+        <p>Total: $<span id="total">0</span></p>
+        <button onclick="vaciarCarrito()">Vaciar</button>
+    </div>
+
+
+        <div class="contenedor">
+
+            <div>
+                <h2>¿Qué es Consony?</h2>
+                <p>
+                    Consony es una tienda virtual de consolas de videojuegos. Tanto actuales como retro! Aqui puedes encontrar
+                    <br> una gran variedad de consolas, portátiles, de sobremesa y accesorios!
+                </p>
+                <p>
+                Disfruta de tu pasión por el coleccionismo de consolas con nosotros!    
+                </p>
+            </div>
+
+            <!--Botones de categorías-->
+
+            <div class="categoria">
+                <button onclick="mostrarCategoria('playstation')">PlayStation</button>
+                <button onclick="mostrarCategoria('xbox')">Xbox</button>
+                <button onclick="mostrarCategoria('nintendo')">Nintendo</button>
+            </div>
+
+            <!--Productos-->
+
+<div id="productos">
+
+    <div class="producto playstation">
+        <img src="C:\workspace\consony\img\ps5.avif" alt="PlayStation 5">
+        <h3>PlayStation 5</h3>
+        <p>$499.99</p>
+        <button onclick="agregarAlCarrito('PlayStation 5', 499.99)">
+            Comprar
+        </button>
+    </div>
+
+
+    <div class="producto playstation">
+        <img src="C:\workspace\consony\img\ps4.avif" alt="PlayStation 4">
+        <h3>PlayStation 4</h3>
+        <p>$299.99</p>
+        <button onclick="agregarAlCarrito('PlayStation 4', 299.99)">
+            Comprar
+        </button>
+    </div>
+
+    <div class="producto xbox">
+        <img src="C:\workspace\consony\img\xboxsx.avif" alt="Xbox Series X">
+        <h3>Xbox Series X</h3>
+        <p>$479.99</p>
+        <button onclick="agregarAlCarrito('Xbox Series X', 479.99)">
+            Comprar
+        </button>
+    </div>
+
+    <div class="producto xbox">
+        <img src="C:\workspace\consony\img\xboxtrisixty.avif" alt="Xbox 360">
+        <h3>Xbox 360</h3>
+        <p>$119.99</p>
+        <button onclick="agregarAlCarrito('Xbox 360', 119.99)">
+            Comprar
+        </button>
+    </div>
+
+    <div class="producto nintendo">
+        <img src="C:\workspace\consony\img\nswitch.jpeg" alt="Nintendo Switch">
+        <h3>Nintendo Switch</h3>
+        <p>$299.99</p>
+        <button onclick="agregarAlCarrito('Nintendo Switch', 299.99)">
+            Comprar
+        </button>
+    </div>
+
+    <div class="producto nintendo">
+        <img src="C:\workspace\consony\img\ntridies.jpg" alt="New Nintendo 3DS">
+        <h3>New Nintendo 3DS</h3>
+        <p>$159.99</p>
+        <button onclick="agregarAlCarrito('New Nintendo 3DS', 159.99)">
+            Comprar
+        </button>
+    </div>
+
+</div>
+
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
